@@ -18,5 +18,5 @@ export default async () => {
 
 // Schedule: run every 5 minutes
 export const config = {
-  schedule: "@every 5m",
+  schedule: "@every 15m",
 };
